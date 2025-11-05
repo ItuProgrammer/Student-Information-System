@@ -1,0 +1,32 @@
+<!-- templates/layout.html -->
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h2>Student Information System</h2>
+        <nav>
+      <a th:href="@{/register}">Register</a>
+         <a th:href="@{/dashboard}">Dashboard</a>
+        <a th:href="@{/profile}">Profile</a>
+        <a th:href="@{/grades}">Grades</a>
+        <a th:href="@{/logout}">Logout</a>
+
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+        <div th:replace="${content}"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Student Info System</p>
+    </footer>
+</body>
+</html>

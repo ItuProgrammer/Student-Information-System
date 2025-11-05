@@ -1,0 +1,16 @@
+<!-- templates/partials/profile.html -->
+<div th:fragment="profileSection">
+    <h4>Profile Information</h4>
+    <form th:action="@{/updateProfile}" method="post">
+        <label>Name:</label>
+        <input type="text" th:field="${student.name}" /><br>
+
+        <label>Email:</label>
+        <input type="email" th:field="${student.email}" /><br>
+
+        <label>Phone:</label>
+        <input type="text" th:field="${student.phone}" /><br>
+
+        <button type="submit">Update Profile</button>
+    </form>
+</div>

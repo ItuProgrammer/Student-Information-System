@@ -1,0 +1,11 @@
+<!-- templates/partials/grades.html -->
+<div th:fragment="gradesSection">
+    <h4>Grades</h4>
+    <table border="1">
+        <tr><th>Course</th><th>Grade</th></tr>
+        <tr th:each="grade : ${student.grades}">
+            <td th:text="${grade.course}"></td>
+            <td th:text="${grade.value}"></td>
+        </tr>
+    </table>
+</div>

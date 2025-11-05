@@ -1,0 +1,165 @@
+/* 🌙 Global styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header bar */
+header {
+    background-color: #004aad;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+/* Navbar links */
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffdd00;
+}
+
+/* Main content area */
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Section card style */
+.section-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px 40px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.section-card h3 {
+    color: #004aad;
+    border-bottom: 2px solid #004aad;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Tables (used in profile, grades, dashboard) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    padding: 10px;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f6ff;
+}
+
+/* Form styles (login/register) */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 8px 0 4px;
+    font-weight: 600;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #004aad;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    background-color: #004aad;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #003380;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #004aad;
+    color: white;
+    margin-top: 430px;
+    font-size: 14px;
+}
+
+/* Messages */
+p[style*="color:red"] {
+    font-weight: bold;
+}
+
+p[style*="color:green"] {
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    main {
+        padding: 20px;
+    }
+
+    .section-card {
+        padding: 20px;
+    }
+
+    header, footer {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px;
+        display: inline-block;
+    }
+}

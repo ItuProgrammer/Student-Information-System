@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <h2>Student Profile</h2>
+    <nav>
+        <a th:href="@{/dashboard}">Dashboard</a>
+        <a th:href="@{/logout}">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <div class="section-card">
+        <h3>Personal Information</h3>
+        <table>
+            <tr><th>Name</th><td th:text="${student.name}"></td></tr>
+            <tr><th>Email</th><td th:text="${student.email}"></td></tr>
+            <tr><th>Program</th><td th:text="${student.program}"></td></tr>
+            <tr><th>Year</th><td th:text="${student.year}"></td></tr>
+        </table>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Student Information System</p>
+</footer>
+</body>
+</html>
